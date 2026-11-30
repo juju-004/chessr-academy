@@ -1,6 +1,6 @@
 // Edit these once and every button on the site updates.
-export const WHATSAPP_NUMBER = "234XXXXXXXXXX"; // digits only, with country code, e.g. 2348012345678
-export const EMAIL = "hello@chessr.com";
+export const WHATSAPP_NUMBER = "2347036869758"; // digits only, with country code, e.g. 2348012345678
+export const EMAIL = "chessracademy@gmail.com";
 export const LOCATION = "Lagos, Nigeria";
 
 export function trialLink(plan?: string) {
@@ -11,6 +11,7 @@ export function trialLink(plan?: string) {
 }
 
 export function schoolLink() {
-  const text = "Hi ChessR Academy, I'd like to talk about a chess program for our school.";
+  const text =
+    "Hi ChessR Academy, I'd like to talk about a chess program for our school.";
   return `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(text)}`;
 }
